@@ -1,0 +1,16 @@
+{
+    "name": "json-clean-cli",
+    "version": "1.0.0",
+    "description": "CLI JSON processor - query, filter, flatten, and transform JSON from the command line",
+    "main": "src/index.js",
+    "bin": {
+        "jc": "bin/cli.js"
+    },
+    "keywords": ["json", "cli", "filter", "query", "flatten", "transform"],
+    "author": "jko-yohan",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/jko-yohan/json-clean"
+    }
+}
